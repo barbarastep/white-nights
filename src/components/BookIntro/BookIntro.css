@@ -1,0 +1,75 @@
+.book-intro {
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+
+  background-color: var(--color-midnight);
+}
+
+.book-intro__background {
+  grid-area: 1 / 1;
+  align-self: start;
+
+  position: sticky;
+  top: 0;
+  z-index: var(--z-background);
+
+  height: 100vh;
+  height: 100svh;
+
+  pointer-events: none;
+}
+
+.book-intro__image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.book-intro__overlay {
+  position: absolute;
+  inset: 0;
+
+  background-color: var(--color-midnight);
+  opacity: 0.39;
+}
+
+.book-intro__content {
+  grid-area: 1 / 1;
+
+  position: relative;
+  z-index: var(--z-content);
+
+  min-width: 0;
+}
+
+.book-intro__content::after {
+  content: '';
+  display: block;
+
+  height: 30vh;
+  height: 30svh;
+
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    color-mix(in srgb, var(--color-background) 20%, transparent) 25%,
+    color-mix(in srgb, var(--color-background) 65%, transparent) 50%,
+    color-mix(in srgb, var(--color-background) 90%, transparent) 70%,
+    color-mix(in srgb, var(--color-background) 98%, transparent) 85%,
+    var(--color-background) 95%,
+    var(--color-background) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-intro__background {
+    position: absolute;
+    inset: 0;
+
+    height: 100%;
+  }
+}

@@ -16,10 +16,6 @@
   --color-accent: var(--color-gold);
   --color-border: var(--color-twilight);
 
-  /* Primary action */
-  --color-button-background: var(--color-ivory);
-  --color-button-text: var(--color-midnight);
-
   /* Font families */
   --font-heading: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Inter', Arial, sans-serif;
@@ -63,7 +59,7 @@
 
   --page-gutter: clamp(1rem, 4vw, 4rem);
   --section-spacing: clamp(3rem, 8vw, 8rem);
-  --paragraph-spacing: 1.25em;
+  --paragraph-spacing: 0.75em;
 
   /* Motion duration */
   --duration-fast: 150ms;
@@ -82,9 +78,4 @@
   --z-content: 2;
   --z-navigation: 20;
   --z-modal: 100;
-}
-
-body {
-  background-color: var(--color-background);
-  color: var(--color-text-primary);
 }

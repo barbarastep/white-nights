@@ -1,0 +1,35 @@
+.epigraph {
+  display: grid;
+  place-items: center;
+
+  min-height: 65svh;
+
+  margin: 0;
+  padding: var(--section-spacing) var(--page-gutter);
+
+  color: var(--color-text-inverse);
+}
+
+.epigraph__content {
+  width: fit-content;
+  max-width: 100%;
+}
+
+.epigraph__quote {
+  margin: 0;
+
+  font-family: var(--font-heading);
+  font-size: var(--font-size-subtitle);
+  font-style: italic;
+  line-height: var(--line-height-normal);
+}
+
+.epigraph__author {
+  margin-top: var(--space-6);
+
+  font-family: var(--font-heading);
+  font-size: var(--font-size-base);
+  color: var(--color-text-inverse);
+
+  text-align: right;
+}

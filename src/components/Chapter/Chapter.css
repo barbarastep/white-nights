@@ -1,0 +1,39 @@
+.chapter {
+  padding: var(--section-spacing) var(--page-gutter);
+
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.chapter__content {
+  width: 100%;
+  max-width: var(--width-reading);
+
+  margin-inline: auto;
+
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+}
+
+.chapter__title {
+  margin-bottom: var(--space-16);
+
+  font-family: var(--font-heading);
+  font-size: var(--font-size-chapter);
+  font-weight: var(--font-weight-regular);
+
+  text-align: center;
+}
+
+.chapter__text {
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-reading);
+
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+.chapter__text p + p {
+  margin-top: var(--paragraph-spacing);
+}

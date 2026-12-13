@@ -36,8 +36,8 @@ Currently in early development.
 ## Roadmap
 
 - [x] Project initialization
-- [ ] Design system
-- [ ] Book cover
+- [x] Design system
+- [x] Book cover
 - [ ] First chapter introduction
 - [ ] Scroll-driven animations
 - [ ] Public demo

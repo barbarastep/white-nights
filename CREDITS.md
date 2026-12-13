@@ -4,6 +4,9 @@
 
 - White Nights (1848) by Fyodor Dostoevsky.
 - Original Russian text — public domain.
+- Edition: Collected Works in 15 Volumes.
+  Nauka, Leningrad, 1988. Vol. 2, pp. 152–202.
+- Reference: [Russian Virtual Library](https://rvb.ru/dostoevski/01text/vol2/13.htm).
 
 ## Artwork
 
